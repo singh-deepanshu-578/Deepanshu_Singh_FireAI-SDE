@@ -19,7 +19,7 @@ Photos:
 
 ![Photo at 01:00 PM](images/photo_1300.jpg)
 
-What I saw:
+What I saw: I saw many youngsters smoking there. Some stressed, some sad and some were doing because of their addiction and habit.
 
 ## conversation with him
 
