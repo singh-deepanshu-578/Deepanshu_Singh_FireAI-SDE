@@ -9,6 +9,10 @@ This assists someone who smokes and wishes to reduce their smoking. Users record
 - `data.csv`: the craving log
 - `research.md`, `fieldwork.md`, `reflection.md`: the assignment write-ups
 
+## Project Live Link
+
+https://singh-deepanshu-578.github.io/Deepanshu_Singh_FireAI-SDE/
+
 ## How to run
 
 You need Python version 3. Nothing else to install.
