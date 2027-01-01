@@ -1,18 +1,18 @@
-# Fieldwork (1.5 h)
+# Fieldwork
 
 Place:
 Date:
 
 ## 20 minutes at the place
 
-Photos (no faces or ID cards; keep the camera timestamp):
+Photos:
 
 1. `photo1.jpg` taken at **:**
 2. `photo2.jpg` taken at **:**
 
 What I saw:
 
-## One conversation (18+, with their permission)
+## conversation with him
 
 Name: Anmol
 Role: Working Professional
@@ -24,7 +24,7 @@ Three things they said:
 
 One thing that surprised me: Whilst saying that smoking provides him with nothing and that nobody should smoke, he also stated that he does enjoy smoking and finds it difficult to stop.
 
-## Friend's answers (background)
+## Friend's answers
 
 - He smokes approximately 10 cigarettes per day. He vapes 4-5 times per year and states that vaping ‘freezes’ his head.
 - Each cigarette costs either Rs.13 or 15. A pack (10 cigarettes) costs approximately Rs. 123 and 20 cigarettes can cost up to Rs. 400.
@@ -48,4 +48,4 @@ My friend pings me when he smokes and gives information regarding his feelings, 
 
 Problems: My friend may fail to ping me, and/or e-mail me later and mis-remember the time and/or his feeling. Also, he may ping me less information than he actually smokes. Only one person’s information is collected.
 
-Columns: date, time (24-hour), product, place, activity, mood, strength_1to10, gave_in (yes/no)
+Columns in data.csv: date, time (24-hour), product, activity, mood, strength_1to10, gave_in (yes/no)
