@@ -43,6 +43,6 @@ From the 8 entries dated 31 December 2026:
 - The most common moment is not proven to be the cause.
 - The app's email screen is not a real login, and history stays in one browser with no cloud backup.
 
-## Screen recording (3 minutes)
+## Screen recording
 
-TODO: add link.
+https://drive.google.com/file/d/1MV9CmmF_SnLs9IIMTE6UKtSgKqwS2DaT/view?usp=sharing
