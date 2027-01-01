@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Ease Off helps you cut down on smoking or vaping, one craving at a time."
+    />
+    <title>Ease Off</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <section id="login" hidden>
+        <h1>One craving<br />at a time.</h1>
+        <p>Enter your email to open your history on this phone. No password.</p>
+        <input
+          id="email"
+          type="email"
+          placeholder="Your email"
+          aria-label="Your email"
+        />
+        <button class="go" id="enter">Continue</button>
+        <p id="loginErr" role="status"></p>
+        <button class="go" id="skip">Skip, keep it on this phone</button>
+      </section>
+
+      <section id="setup" hidden>
+        <p id="stepNo"></p>
+        <div class="q">
+          <h1>What should I call you?</h1>
+          <input
+            id="name"
+            placeholder="Your first name"
+            aria-label="Your name"
+          />
+        </div>
+        <div class="q">
+          <h1>Why do you want to cut down?</h1>
+          <input
+            id="why"
+            placeholder="I want to play a full match without getting breathless."
+            aria-label="Your reason"
+          />
+        </div>
+        <div class="q">
+          <h1>What does it cost you?</h1>
+          <label
+            >Price of one packet or vape (₹)<input
+              id="price"
+              type="number"
+              min="1"
+              placeholder="e.g. 140"
+          /></label>
+          <label
+            >Days it lasts<input
+              id="days"
+              type="number"
+              min="1"
+              placeholder="e.g. 1"
+          /></label>
+          <p id="yearly"></p>
+        </div>
+        <div class="q">
+          <h1>How many cigarettes or puffs a day?</h1>
+          <p>
+            A rough guess is fine. The first four days show the real number.
+          </p>
+          <div class="step">
+            <button id="less" aria-label="less">-</button>
+            <input
+              id="base"
+              type="number"
+              min="1"
+              value="10"
+              aria-label="per day"
+            />
+            <button id="more" aria-label="more">+</button>
+          </div>
+        </div>
+        <div class="q">
+          <h1>How long until your last one?</h1>
+          <p>Your daily number drops a little until then.</p>
+          <div class="chips" id="weeks">
+            <button data-v="2">2 weeks</button>
+            <button data-v="4">4 weeks</button>
+            <button data-v="6">6 weeks</button>
+            <button data-v="8">8 weeks</button>
+            <button data-v="12">12 weeks</button>
+          </div>
+          <p id="clearDay"></p>
+        </div>
+        <div class="q">
+          <h1>Write to yourself for a hard day</h1>
+          <input
+            id="note"
+            placeholder="This feeling will pass. Wait ten minutes first."
+            aria-label="Note to yourself"
+          />
+        </div>
+        <button class="go" id="next">Next</button>
+        <button class="go" id="back">Back</button>
+        <p id="setupErr" role="status"></p>
+      </section>
+
+      <section id="today" hidden>
+        <p id="hello"></p>
+        <div class="big" id="dayNo"></div>
+        <p id="limit"></p>
+        <p id="reason"></p>
+        <button class="go" id="want">I want one</button>
+        <button class="go" id="add"></button>
+      </section>
+
+      <section id="craving" hidden>
+        <h1 id="strongQ"></h1>
+        <div class="sl">
+          <input
+            id="s1"
+            type="range"
+            min="1"
+            max="10"
+            aria-label="How strong, 1 to 10"
+          /><b></b>
+        </div>
+        <div class="ends"><span>Barely there</span><span>Intense</span></div>
+        <h3>What's behind it?</h3>
+        <div class="chips" id="activity">
+          <button data-v="Autopilot">Autopilot</button>
+          <button data-v="Stress">Stress</button>
+          <button data-v="Bored">Bored</button>
+          <button data-v="After food">After food</button>
+          <button data-v="Chai or coffee">Chai or coffee</button>
+          <button data-v="Drinking">Drinking</button>
+          <button data-v="With friends">With friends</button>
+          <button data-v="Can't sleep">Can't sleep</button>
+          <button data-v="Just woke up">Just woke up</button>
+          <button data-v="Going to office">Going to office</button>
+          <button data-v="Cold weather">Cold weather</button>
+        </div>
+        <h3>What is it?</h3>
+        <div class="chips" id="product">
+          <button data-v="cigarette">Cigarette</button>
+          <button data-v="vape">Vape</button>
+        </div>
+        <input id="place" placeholder="Where are you?" aria-label="Place" />
+        <button class="go" id="play"></button>
+      </section>
+
+      <section id="game" hidden>
+        <h1 id="gameName"></h1>
+        <p>
+          <b id="time"></b> seconds left. <span id="tip"></span>
+          <b id="count"></b>
+        </p>
+        <div id="field"></div>
+        <button class="go" id="skipGame">Skip</button>
+      </section>
+
+      <section id="after" hidden>
+        <h1>And now?</h1>
+        <p id="started"></p>
+        <div class="sl">
+          <input
+            id="s2"
+            type="range"
+            min="1"
+            max="10"
+            aria-label="How strong now"
+          /><b></b>
+        </div>
+        <div class="ends"><span>Barely there</span><span>Intense</span></div>
+        <p id="why2"></p>
+        <p id="note2"></p>
+        <button class="go" id="pass">Let it pass</button>
+        <button class="go" id="had">I had one</button>
+      </section>
+
+      <section id="menu" hidden>
+        <h1>Pick a game</h1>
+        <button class="go" data-game="0">Bubble pop</button>
+        <button class="go" data-game="1">Block stack</button>
+        <button class="go" data-game="2">Memory match</button>
+      </section>
+
+      <section id="patterns" hidden>
+        <h1>Your patterns</h1>
+        <div id="stats"></div>
+        <h2>History</h2>
+        <div id="history"></div>
+        <textarea id="csv" rows="6" readonly aria-label="data.csv"></textarea>
+        <button class="go" id="copy">Copy data.csv</button>
+        <p>Free help to quit: <a href="tel:1800112356">1800-112-356</a></p>
+        <button class="go" id="logout">Log out</button>
+      </section>
+    </main>
+
+    <nav id="nav" hidden>
+      <button id="navToday">Today</button>
+      <button id="navPlay">Play</button>
+      <button id="navSetup">Setup</button>
+      <button id="navPatterns">Patterns</button>
+    </nav>
+    <script src="script.js"></script>
+  </body>
+</html>

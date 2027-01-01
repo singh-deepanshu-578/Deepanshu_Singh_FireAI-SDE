@@ -1,0 +1,330 @@
+/* ---------- Theme ---------- */
+:root {
+  --bg: #f3f5f9;
+  --ink: #0d1b33;
+  --card: #fff;
+  --hot: #122a4f;
+  box-sizing: border-box;
+  padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  background: var(--hot);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Layout ---------- */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+main {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px 20px 90px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.big {
+  margin: 8px 0;
+  color: var(--hot);
+  font-size: 5rem;
+  font-weight: 700;
+}
+
+/* ---------- Screen backgrounds ---------- */
+body.night,
+body.dusk {
+  --ink: #fff;
+}
+
+body.night {
+  background:
+    radial-gradient(circle at 88% 12%, #8fb6ee88, transparent 25%),
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 120px, #fffa, transparent),
+    radial-gradient(1.5px 1.5px at 150px 70px, #fff8, transparent),
+    linear-gradient(#0b1c3d, #183763 55%, #4a7aa8);
+  background-size: 100% 100%, 170px 190px, 230px 250px, 190px 210px, 100% 100%;
+}
+
+body.dusk {
+  background: linear-gradient(#142c60, #b5607c 60%, #ffc27d);
+}
+
+/* ---------- Form controls ---------- */
+button,
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  border-color: var(--hot);
+}
+
+.go {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 30px;
+  background: var(--hot);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.night input,
+.night textarea,
+.night button:not(.go) {
+  background: #fff;
+  color: #0d1b33;
+}
+
+.night .go {
+  background: #fff;
+  color: #0d1b33;
+}
+
+.night .big {
+  color: #fff;
+}
+
+#skip {
+  margin-top: 30vh;
+}
+
+#patterns a {
+  color: var(--hot);
+}
+
+/* ---------- Bottom navigation ---------- */
+nav {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+  background: var(--card);
+}
+
+nav button {
+  flex: 1;
+}
+
+/* ---------- Choice chips ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.chips button {
+  padding: 10px 18px;
+  border-radius: 30px;
+  box-shadow: 0 2px 10px #122a4f14;
+}
+
+.chips [aria-pressed="true"] {
+  border-color: #0d1b33;
+  background: #0d1b33;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* ---------- Plus / minus stepper ---------- */
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.step button {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px #122a4f22;
+  font-size: 1.5rem;
+}
+
+.step input {
+  width: 160px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ---------- Strength slider ---------- */
+.sl {
+  --x: 44%;
+  position: relative;
+}
+
+.sl input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 30px;
+  background:
+    linear-gradient(90deg, transparent var(--x), #fff var(--x)),
+    linear-gradient(160deg, #27447c, #a85f86 55%, #f2a25c);
+}
+
+.sl input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 56px;
+  height: 56px;
+  opacity: 0;
+}
+
+.sl input::-moz-range-thumb {
+  width: 56px;
+  height: 56px;
+  opacity: 0;
+}
+
+.sl b {
+  position: absolute;
+  top: 6px;
+  left: var(--x);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px #0004;
+  color: #0d1b33;
+  line-height: 44px;
+  text-align: center;
+  pointer-events: none;
+  translate: -50%;
+}
+
+.ends {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0 16px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Game area and bubble pop ---------- */
+#field {
+  position: relative;
+  height: 55vh;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--card);
+}
+
+#field button {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--hot);
+}
+
+/* ---------- Block stack ---------- */
+#field.stack {
+  background: linear-gradient(#1d2f5e, #8a5a86 65%, #f0b27a);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.stack div {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.35s ease-out;
+}
+
+.stack .score {
+  position: absolute;
+  top: 8px;
+  z-index: 2;
+  width: 100%;
+  color: #fff;
+  font-size: 3rem;
+  text-align: center;
+}
+
+#field i {
+  position: absolute;
+  height: 28px;
+  background: hsl(var(--h) 65% 55%);
+}
+
+#field i::before,
+#field i::after {
+  content: "";
+  position: absolute;
+}
+
+/* top face */
+#field i::before {
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: hsl(var(--h) 75% 70%);
+  transform: skewX(-45deg);
+  transform-origin: bottom;
+}
+
+/* side face */
+#field i::after {
+  top: 0;
+  left: 100%;
+  width: 12px;
+  height: 100%;
+  background: hsl(var(--h) 55% 40%);
+  transform: skewY(-45deg);
+  transform-origin: left;
+}
+
+/* ---------- Memory match ---------- */
+#field.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8px;
+  padding: 8px;
+}
+
+#field.cards button {
+  position: static;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 12px;
+  font-size: 2rem;
+}
