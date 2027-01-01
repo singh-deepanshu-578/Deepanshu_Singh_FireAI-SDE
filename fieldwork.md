@@ -7,8 +7,17 @@ Date:
 
 Photos:
 
-1. `photo1.jpg` taken at **:**
-2. `photo2.jpg` taken at **:**
+### 09:00 AM – 31 December 2026
+
+![Photo at 09:00 AM](images/photo_0900.jpg)
+
+### 11:00 AM – 31 December 2026
+
+![Photo at 11:00 AM](images/photo_1100.jpg)
+
+### 01:00 PM – 31 December 2026
+
+![Photo at 01:00 PM](images/photo_1300.jpg)
 
 What I saw:
 
